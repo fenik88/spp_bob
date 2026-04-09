@@ -1,0 +1,53 @@
+﻿============================================================
+           РЕЗУЛЬТАТЫ ТЕСТИРОВАНИЯ
+           Дата: 2026-04-09 02:17:22
+============================================================
+
+  [PASS] AsyncTests.Асинхронная сумма 3+7=10  [79,5 мс]
+  [PASS] AsyncTests.ToUpperAsync_ReturnsUpperCase  [48,9 мс]
+  [PASS] AsyncTests.DivideAsync_ByZero_ThrowsException  [31,7 мс]
+  [PASS] AsyncTests.ToUpperAsync_NullInput_ThrowsArgumentNull  [31,0 мс]
+  [PASS] AsyncTests.FetchDataAsync_ReturnsData  [59,0 мс]
+  [PASS] AsyncTests.FetchDataAsync_WithinTimeout_Passes  [108,7 мс]
+  [PASS] AsyncTests.GetSumAsync_Parametrized(1, 2, 3)  [61,8 мс]
+  [PASS] AsyncTests.GetSumAsync_Parametrized(10, 20, 30)  [62,2 мс]
+  [PASS] AsyncTests.GetSumAsync_Parametrized(-5, 5, 0)  [62,8 мс]
+  [PASS] CalculatorTests.Сложение 2+3=5  [3,1 мс]
+  [PASS] CalculatorTests.Subtract_FiveMinusThree_NotZero  [0,4 мс]
+  [PASS] CalculatorTests.IsEven_FourIsEven_ReturnsTrue  [0,1 мс]
+  [PASS] CalculatorTests.IsEven_ThreeIsNotEven_ReturnsFalse  [0,1 мс]
+  [PASS] CalculatorTests.Multiply_ThreeTimesFour_GreaterThanTen  [0,7 мс]
+  [PASS] CalculatorTests.Add_OneAndOne_LessThanFive  [0,2 мс]
+  [PASS] CalculatorTests.Divide_ByZero_ThrowsDivideByZero  [0,5 мс]
+  [PASS] CalculatorTests.Factorial_NegativeNumber_ThrowsArgumentException  [3,1 мс]
+  [PASS] CalculatorTests.Факториал параметризованный(0, 1)  [0,1 мс]
+  [PASS] CalculatorTests.Факториал параметризованный(1, 1)  [0,2 мс]
+  [PASS] CalculatorTests.Факториал параметризованный(5, 120)  [0,0 мс]
+  [PASS] CalculatorTests.Факториал параметризованный(6, 720)  [0,0 мс]
+  [PASS] CalculatorTests.Calculator_IsCorrectType  [0,3 мс]
+  [PASS] SharedContextTestsA.SharedContext: контекст инициализирован  [0,1 мс]
+  [PASS] SharedContextTestsA.SharedContext: данные содержат record1  [0,3 мс]
+  [PASS] SharedContextTestsA.Context_HasThreeRecords  [0,1 мс]
+  [PASS] SharedContextTestsB.SharedContext B: контекст не null  [0,1 мс]
+  [PASS] SharedContextTestsB.SharedContext B: данные содержат record3  [0,1 мс]
+  [PASS] SharedContextTestsB.Context_DataIsNotEmpty  [0,2 мс]
+  [SKIP] SkipAndTimeoutTests.SkippedTest_NоReason  [0,0 мс]  -> Тест пропущен
+  [SKIP] SkipAndTimeoutTests.SkippedTest_WithReason  [0,0 мс]  -> Функционал ещё не реализован
+  [PASS] SkipAndTimeoutTests.FastTest_WithinTimeout  [64,7 мс]
+  [FAIL] SkipAndTimeoutTests.Медленный тест — превышение тайм-аута  [112,1 мс]  -> Тест превысил допустимое время выполнения: 100 мс
+  [PASS] StringServiceTests.Add_ValidItem_ServiceNotNull  [0,3 мс]
+  [PASS] StringServiceTests.Add_Item_ContainsIt  [0,5 мс]
+  [PASS] StringServiceTests.NewService_IsEmpty  [0,2 мс]
+  [PASS] StringServiceTests.AfterAdd_IsNotEmpty  [0,1 мс]
+  [PASS] StringServiceTests.Add_ThreeItems_CountIsThree  [0,1 мс]
+  [PASS] StringServiceTests.Конкатенация содержит элемент  [1,1 мс]
+  [PASS] StringServiceTests.Add_EmptyString_ThrowsArgumentException  [0,2 мс]
+  [PASS] StringServiceTests.GetByIndex_OutOfRange_ThrowsException  [1,2 мс]
+  [PASS] StringServiceTests.Search_NoResults_ReturnsEmptyList  [0,7 мс]
+  [PASS] StringServiceTests.Search_ReturnsCorrectResult(hello world, hello, True)  [0,1 мс]
+  [PASS] StringServiceTests.Search_ReturnsCorrectResult(hello world, xyz, False)  [0,2 мс]
+
+------------------------------------------------------------
+  Всего: 43  Пройдено: 40  Провалено: 1  Пропущено: 2  Ошибки: 0
+  Общее время: 0,75 сек
+------------------------------------------------------------

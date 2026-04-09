@@ -1,0 +1,66 @@
+﻿============================================================
+           РЕЗУЛЬТАТЫ ТЕСТИРОВАНИЯ [ПОСЛЕДОВАТЕЛЬНЫЙ]
+           Дата: 2026-04-09 02:43:13
+============================================================
+
+  [PASS] AsyncTests.Асинхронная сумма 3+7=10  [53,6 мс]
+  [PASS] AsyncTests.ToUpperAsync_ReturnsUpperCase  [45,3 мс]
+  [PASS] AsyncTests.DivideAsync_ByZero_ThrowsException  [32,3 мс]
+  [PASS] AsyncTests.ToUpperAsync_NullInput_ThrowsArgumentNull  [34,1 мс]
+  [PASS] AsyncTests.FetchDataAsync_ReturnsData  [59,5 мс]
+  [PASS] AsyncTests.FetchDataAsync_WithinTimeout_Passes  [108,8 мс]
+  [PASS] AsyncTests.GetSumAsync_Parametrized(1, 2, 3)  [62,3 мс]
+  [PASS] AsyncTests.GetSumAsync_Parametrized(10, 20, 30)  [62,4 мс]
+  [PASS] AsyncTests.GetSumAsync_Parametrized(-5, 5, 0)  [62,5 мс]
+  [PASS] CalculatorTests.Сложение 2+3=5  [2,3 мс]
+  [PASS] CalculatorTests.Subtract_FiveMinusThree_NotZero  [0,3 мс]
+  [PASS] CalculatorTests.IsEven_FourIsEven_ReturnsTrue  [0,1 мс]
+  [PASS] CalculatorTests.IsEven_ThreeIsNotEven_ReturnsFalse  [0,1 мс]
+  [PASS] CalculatorTests.Multiply_ThreeTimesFour_GreaterThanTen  [0,2 мс]
+  [PASS] CalculatorTests.Add_OneAndOne_LessThanFive  [0,2 мс]
+  [PASS] CalculatorTests.Divide_ByZero_ThrowsDivideByZero  [0,4 мс]
+  [PASS] CalculatorTests.Factorial_NegativeNumber_ThrowsArgumentException  [0,3 мс]
+  [PASS] CalculatorTests.Факториал параметризованный(0, 1)  [0,1 мс]
+  [PASS] CalculatorTests.Факториал параметризованный(1, 1)  [0,1 мс]
+  [PASS] CalculatorTests.Факториал параметризованный(5, 120)  [0,0 мс]
+  [PASS] CalculatorTests.Факториал параметризованный(6, 720)  [0,0 мс]
+  [PASS] CalculatorTests.Calculator_IsCorrectType  [0,2 мс]
+  [PASS] SharedContextTestsA.SharedContext: контекст инициализирован  [0,1 мс]
+  [PASS] SharedContextTestsA.SharedContext: данные содержат record1  [0,3 мс]
+  [PASS] SharedContextTestsA.Context_HasThreeRecords  [0,1 мс]
+  [PASS] SharedContextTestsB.SharedContext B: контекст не null  [0,0 мс]
+  [PASS] SharedContextTestsB.SharedContext B: данные содержат record3  [0,1 мс]
+  [PASS] SharedContextTestsB.Context_DataIsNotEmpty  [0,2 мс]
+  [SKIP] SkipAndTimeoutTests.SkippedTest_NоReason  [0,0 мс]  -> Тест пропущен
+  [SKIP] SkipAndTimeoutTests.SkippedTest_WithReason  [0,0 мс]  -> Функционал ещё не реализован
+  [PASS] SkipAndTimeoutTests.FastTest_WithinTimeout  [54,9 мс]
+  [FAIL] SkipAndTimeoutTests.Медленный тест — превышение тайм-аута  [109,9 мс]  -> Тест превысил допустимое время выполнения: 100 мс
+  [PASS] SlowDatabaseTests.QueryDatabase: id=1  [202,6 мс]
+  [PASS] SlowDatabaseTests.QueryDatabase: id=2  [203,0 мс]
+  [PASS] SlowDatabaseTests.QueryDatabase: id=5  [202,7 мс]
+  [PASS] SlowDatabaseTests.FetchFromApi: users  [156,4 мс]
+  [PASS] SlowDatabaseTests.FetchFromApi: products  [156,1 мс]
+  [PASS] SlowDatabaseTests.ProcessFile: .txt  [191,6 мс]
+  [PASS] SlowDatabaseTests.ProcessFile: .pdf  [183,3 мс]
+  [PASS] SlowAsyncTests.QueryDatabaseAsync: id=1  [202,5 мс]
+  [PASS] SlowAsyncTests.QueryDatabaseAsync: id=3  [202,9 мс]
+  [PASS] SlowAsyncTests.FetchFromApiAsync: orders  [156,2 мс]
+  [PASS] SlowAsyncTests.FetchFromApiAsync: reports  [155,8 мс]
+  [PASS] SlowAsyncTests.FetchFromApiAsync с тайм-аутом 500 мс (должен пройти)  [156,6 мс]
+  [FAIL] SlowAsyncTests.QueryDatabaseAsync с тайм-аутом 100 мс (должен упасть)  [109,1 мс]  -> Тест превысил допустимое время выполнения: 100 мс
+  [PASS] StringServiceTests.Add_ValidItem_ServiceNotNull  [0,5 мс]
+  [PASS] StringServiceTests.Add_Item_ContainsIt  [0,4 мс]
+  [PASS] StringServiceTests.NewService_IsEmpty  [0,2 мс]
+  [PASS] StringServiceTests.AfterAdd_IsNotEmpty  [0,1 мс]
+  [PASS] StringServiceTests.Add_ThreeItems_CountIsThree  [0,1 мс]
+  [PASS] StringServiceTests.Конкатенация содержит элемент  [0,4 мс]
+  [PASS] StringServiceTests.Add_EmptyString_ThrowsArgumentException  [0,1 мс]
+  [PASS] StringServiceTests.GetByIndex_OutOfRange_ThrowsException  [0,2 мс]
+  [PASS] StringServiceTests.Search_NoResults_ReturnsEmptyList  [0,3 мс]
+  [PASS] StringServiceTests.Search_ReturnsCorrectResult(hello world, hello, True)  [0,1 мс]
+  [PASS] StringServiceTests.Search_ReturnsCorrectResult(hello world, xyz, False)  [0,2 мс]
+
+------------------------------------------------------------
+  Всего: 56  Пройдено: 52  Провалено: 2  Пропущено: 2  Ошибки: 0
+  Общее время: 2,984 сек  [ПОСЛЕДОВАТЕЛЬНЫЙ]
+------------------------------------------------------------

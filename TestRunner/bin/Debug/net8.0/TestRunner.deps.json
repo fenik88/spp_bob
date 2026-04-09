@@ -1,0 +1,70 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "TestRunner/1.0.0": {
+        "dependencies": {
+          "MyTestFramework": "1.0.0",
+          "SampleProject.Tests": "1.0.0"
+        },
+        "runtime": {
+          "TestRunner.dll": {}
+        }
+      },
+      "MyTestFramework/1.0.0": {
+        "runtime": {
+          "MyTestFramework.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "SampleProject/1.0.0": {
+        "runtime": {
+          "SampleProject.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "SampleProject.Tests/1.0.0": {
+        "dependencies": {
+          "MyTestFramework": "1.0.0",
+          "SampleProject": "1.0.0"
+        },
+        "runtime": {
+          "SampleProject.Tests.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "TestRunner/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "MyTestFramework/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "SampleProject/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "SampleProject.Tests/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

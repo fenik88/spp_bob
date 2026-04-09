@@ -1,0 +1,11 @@
+E:\SPP_lab\MyTestFramework\bin\Debug\net8.0\MyTestFramework.deps.json
+E:\SPP_lab\MyTestFramework\bin\Debug\net8.0\MyTestFramework.dll
+E:\SPP_lab\MyTestFramework\bin\Debug\net8.0\MyTestFramework.pdb
+E:\SPP_lab\MyTestFramework\obj\Debug\net8.0\MyTestFramework.GeneratedMSBuildEditorConfig.editorconfig
+E:\SPP_lab\MyTestFramework\obj\Debug\net8.0\MyTestFramework.AssemblyInfoInputs.cache
+E:\SPP_lab\MyTestFramework\obj\Debug\net8.0\MyTestFramework.AssemblyInfo.cs
+E:\SPP_lab\MyTestFramework\obj\Debug\net8.0\MyTestFramework.csproj.CoreCompileInputs.cache
+E:\SPP_lab\MyTestFramework\obj\Debug\net8.0\MyTestFramework.dll
+E:\SPP_lab\MyTestFramework\obj\Debug\net8.0\refint\MyTestFramework.dll
+E:\SPP_lab\MyTestFramework\obj\Debug\net8.0\MyTestFramework.pdb
+E:\SPP_lab\MyTestFramework\obj\Debug\net8.0\ref\MyTestFramework.dll

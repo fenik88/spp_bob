@@ -1,0 +1,66 @@
+﻿============================================================
+           РЕЗУЛЬТАТЫ ТЕСТИРОВАНИЯ [ПАРАЛЛЕЛЬНЫЙ]
+           Дата: 2026-04-09 02:43:13
+============================================================
+
+  [PASS] AsyncTests.DivideAsync_ByZero_ThrowsException  [30,5 мс] T#1
+  [PASS] AsyncTests.FetchDataAsync_ReturnsData  [62,3 мс] T#1
+  [PASS] AsyncTests.FetchDataAsync_WithinTimeout_Passes  [109,4 мс] T#1
+  [PASS] AsyncTests.GetSumAsync_Parametrized(-5, 5, 0)  [62,9 мс] T#1
+  [PASS] AsyncTests.GetSumAsync_Parametrized(10, 20, 30)  [62,1 мс] T#1
+  [PASS] AsyncTests.GetSumAsync_Parametrized(1, 2, 3)  [62,5 мс] T#1
+  [PASS] AsyncTests.Асинхронная сумма 3+7=10  [52,2 мс] T#1
+  [PASS] AsyncTests.ToUpperAsync_NullInput_ThrowsArgumentNull  [31,5 мс] T#1
+  [PASS] AsyncTests.ToUpperAsync_ReturnsUpperCase  [31,7 мс] T#1
+  [PASS] CalculatorTests.Add_OneAndOne_LessThanFive  [0,1 мс] T#6
+  [PASS] CalculatorTests.Сложение 2+3=5  [0,3 мс] T#6
+  [PASS] CalculatorTests.Calculator_IsCorrectType  [0,1 мс] T#6
+  [PASS] CalculatorTests.Divide_ByZero_ThrowsDivideByZero  [0,1 мс] T#6
+  [PASS] CalculatorTests.Factorial_NegativeNumber_ThrowsArgumentException  [0,6 мс] T#6
+  [PASS] CalculatorTests.Факториал параметризованный(6, 720)  [0,0 мс] T#6
+  [PASS] CalculatorTests.Факториал параметризованный(5, 120)  [0,0 мс] T#6
+  [PASS] CalculatorTests.Факториал параметризованный(1, 1)  [0,0 мс] T#6
+  [PASS] CalculatorTests.Факториал параметризованный(0, 1)  [0,0 мс] T#6
+  [PASS] CalculatorTests.IsEven_FourIsEven_ReturnsTrue  [0,1 мс] T#6
+  [PASS] CalculatorTests.IsEven_ThreeIsNotEven_ReturnsFalse  [0,1 мс] T#6
+  [PASS] CalculatorTests.Multiply_ThreeTimesFour_GreaterThanTen  [0,1 мс] T#6
+  [PASS] CalculatorTests.Subtract_FiveMinusThree_NotZero  [0,1 мс] T#6
+  [PASS] SharedContextTestsA.SharedContext: данные содержат record1  [0,1 мс] T#7
+  [PASS] SharedContextTestsA.Context_HasThreeRecords  [0,0 мс] T#7
+  [PASS] SharedContextTestsA.SharedContext: контекст инициализирован  [0,3 мс] T#7
+  [PASS] SharedContextTestsB.SharedContext B: данные содержат record3  [0,1 мс] T#4
+  [PASS] SharedContextTestsB.Context_DataIsNotEmpty  [0,1 мс] T#4
+  [PASS] SharedContextTestsB.SharedContext B: контекст не null  [0,3 мс] T#4
+  [PASS] SkipAndTimeoutTests.FastTest_WithinTimeout  [52,2 мс] T#11
+  [SKIP] SkipAndTimeoutTests.SkippedTest_NоReason  [0,0 мс] T#11  -> Тест пропущен
+  [SKIP] SkipAndTimeoutTests.SkippedTest_WithReason  [0,0 мс] T#11  -> Функционал ещё не реализован
+  [FAIL] SkipAndTimeoutTests.Медленный тест — превышение тайм-аута  [109,1 мс] T#11  -> Тест превысил допустимое время выполнения: 100 мс
+  [PASS] SlowAsyncTests.FetchFromApiAsync: orders  [144,8 мс] T#7
+  [PASS] SlowAsyncTests.FetchFromApiAsync: reports  [156,1 мс] T#7
+  [PASS] SlowAsyncTests.FetchFromApiAsync с тайм-аутом 500 мс (должен пройти)  [145,2 мс] T#14
+  [FAIL] SlowAsyncTests.QueryDatabaseAsync с тайм-аутом 100 мс (должен упасть)  [108,8 мс] T#14  -> Тест превысил допустимое время выполнения: 100 мс
+  [PASS] SlowAsyncTests.QueryDatabaseAsync: id=1  [191,6 мс] T#13
+  [PASS] SlowAsyncTests.QueryDatabaseAsync: id=3  [202,9 мс] T#13
+  [PASS] SlowDatabaseTests.FetchFromApi: products  [156,5 мс] T#18
+  [PASS] SlowDatabaseTests.FetchFromApi: users  [159,0 мс] T#18
+  [PASS] SlowDatabaseTests.ProcessFile: .pdf  [187,4 мс] T#12
+  [PASS] SlowDatabaseTests.ProcessFile: .txt  [187,4 мс] T#16
+  [PASS] SlowDatabaseTests.QueryDatabase: id=1  [207,1 мс] T#12
+  [PASS] SlowDatabaseTests.QueryDatabase: id=2  [207,1 мс] T#15
+  [PASS] SlowDatabaseTests.QueryDatabase: id=5  [206,1 мс] T#16
+  [PASS] StringServiceTests.Add_EmptyString_ThrowsArgumentException  [0,1 мс] T#14
+  [PASS] StringServiceTests.Add_Item_ContainsIt  [0,1 мс] T#14
+  [PASS] StringServiceTests.Add_ThreeItems_CountIsThree  [0,1 мс] T#14
+  [PASS] StringServiceTests.Add_ValidItem_ServiceNotNull  [0,3 мс] T#14
+  [PASS] StringServiceTests.AfterAdd_IsNotEmpty  [0,1 мс] T#14
+  [PASS] StringServiceTests.Конкатенация содержит элемент  [0,1 мс] T#14
+  [PASS] StringServiceTests.GetByIndex_OutOfRange_ThrowsException  [0,1 мс] T#14
+  [PASS] StringServiceTests.NewService_IsEmpty  [0,0 мс] T#14
+  [PASS] StringServiceTests.Search_NoResults_ReturnsEmptyList  [0,1 мс] T#14
+  [PASS] StringServiceTests.Search_ReturnsCorrectResult(hello world, xyz, False)  [0,0 мс] T#14
+  [PASS] StringServiceTests.Search_ReturnsCorrectResult(hello world, hello, True)  [0,0 мс] T#14
+
+------------------------------------------------------------
+  Всего: 56  Пройдено: 52  Провалено: 2  Пропущено: 2  Ошибки: 0
+  Общее время: 0,539 сек  [ПАРАЛЛЕЛЬНЫЙ]
+------------------------------------------------------------
