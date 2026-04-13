@@ -1,0 +1,11 @@
+E:\SPP_lab\SampleProject\bin\Debug\net8.0\SampleProject.deps.json
+E:\SPP_lab\SampleProject\bin\Debug\net8.0\SampleProject.dll
+E:\SPP_lab\SampleProject\bin\Debug\net8.0\SampleProject.pdb
+E:\SPP_lab\SampleProject\obj\Debug\net8.0\SampleProject.GeneratedMSBuildEditorConfig.editorconfig
+E:\SPP_lab\SampleProject\obj\Debug\net8.0\SampleProject.AssemblyInfoInputs.cache
+E:\SPP_lab\SampleProject\obj\Debug\net8.0\SampleProject.AssemblyInfo.cs
+E:\SPP_lab\SampleProject\obj\Debug\net8.0\SampleProject.csproj.CoreCompileInputs.cache
+E:\SPP_lab\SampleProject\obj\Debug\net8.0\SampleProject.dll
+E:\SPP_lab\SampleProject\obj\Debug\net8.0\refint\SampleProject.dll
+E:\SPP_lab\SampleProject\obj\Debug\net8.0\SampleProject.pdb
+E:\SPP_lab\SampleProject\obj\Debug\net8.0\ref\SampleProject.dll

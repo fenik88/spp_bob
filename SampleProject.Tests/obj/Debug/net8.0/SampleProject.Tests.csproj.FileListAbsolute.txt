@@ -1,0 +1,15 @@
+E:\SPP_lab\SampleProject.Tests\bin\Debug\net8.0\SampleProject.Tests.deps.json
+E:\SPP_lab\SampleProject.Tests\bin\Debug\net8.0\SampleProject.Tests.dll
+E:\SPP_lab\SampleProject.Tests\bin\Debug\net8.0\SampleProject.Tests.pdb
+E:\SPP_lab\SampleProject.Tests\bin\Debug\net8.0\MyTestFramework.dll
+E:\SPP_lab\SampleProject.Tests\bin\Debug\net8.0\SampleProject.dll
+E:\SPP_lab\SampleProject.Tests\bin\Debug\net8.0\MyTestFramework.pdb
+E:\SPP_lab\SampleProject.Tests\bin\Debug\net8.0\SampleProject.pdb
+E:\SPP_lab\SampleProject.Tests\obj\Debug\net8.0\SampleProject.Tests.csproj.AssemblyReference.cache
+E:\SPP_lab\SampleProject.Tests\obj\Debug\net8.0\SampleProject.Tests.GeneratedMSBuildEditorConfig.editorconfig
+E:\SPP_lab\SampleProject.Tests\obj\Debug\net8.0\SampleProject.Tests.AssemblyInfoInputs.cache
+E:\SPP_lab\SampleProject.Tests\obj\Debug\net8.0\SampleProject.Tests.AssemblyInfo.cs
+E:\SPP_lab\SampleProject.Tests\obj\Debug\net8.0\SampleProject.Tests.csproj.CoreCompileInputs.cache
+E:\SPP_lab\SampleProject.Tests\obj\Debug\net8.0\SamplePr.6C95A511.Up2Date
+E:\SPP_lab\SampleProject.Tests\obj\Debug\net8.0\SampleProject.Tests.dll
+E:\SPP_lab\SampleProject.Tests\obj\Debug\net8.0\SampleProject.Tests.pdb
