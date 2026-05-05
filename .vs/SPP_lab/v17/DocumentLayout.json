@@ -1,14 +1,78 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "E:\\SPP_lab\\",
+  "WorkspaceRootPath": "Z:\\Documents\\SPP_lab\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D4444444-4444-4444-4444-444444444444}|TestRunner\\TestRunner.csproj|e:\\spp_lab\\testrunner\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D4444444-4444-4444-4444-444444444444}|TestRunner\\TestRunner.csproj|solutionrelative:testrunner\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\Documents\\SPP_lab\\TestRunner\\TestRunner.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TestRunner\\TestRunner.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B2222222-2222-2222-2222-222222222222}|SampleProject\\SampleProject.csproj|e:\\spp_lab\\sampleproject\\asyncdataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B2222222-2222-2222-2222-222222222222}|SampleProject\\SampleProject.csproj|solutionrelative:sampleproject\\asyncdataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\Documents\\SPP_lab\\MyTestFramework\\Exceptions\\TestExceptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MyTestFramework\\Exceptions\\TestExceptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\Documents\\SPP_lab\\MyTestFramework\\Assertions\\Assert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MyTestFramework\\Assertions\\Assert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\Documents\\SPP_lab\\SampleProject\\Calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SampleProject\\Calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\Documents\\SPP_lab\\MyTestFramework\\Runner\\TestResult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MyTestFramework\\Runner\\TestResult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\Documents\\SPP_lab\\MyTestFramework\\Runner\\ReportGenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MyTestFramework\\Runner\\ReportGenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\Documents\\SPP_lab\\MyTestFramework\\Runner\\ParallelTestEngine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MyTestFramework\\Runner\\ParallelTestEngine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\Documents\\SPP_lab\\TestRunner\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TestRunner\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\Documents\\SPP_lab\\SampleProject.Tests\\AsyncTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SampleProject.Tests\\AsyncTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\Documents\\SPP_lab\\MyTestFramework\\Runner\\ISharedContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MyTestFramework\\Runner\\ISharedContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\Documents\\SPP_lab\\MyTestFramework\\Attributes\\TestClassAttribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MyTestFramework\\Attributes\\TestClassAttribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\Documents\\SPP_lab\\MyTestFramework\\Attributes\\SharedContextAttribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MyTestFramework\\Attributes\\SharedContextAttribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\Documents\\SPP_lab\\MyTestFramework\\Attributes\\ParameterAttributes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MyTestFramework\\Attributes\\ParameterAttributes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\Documents\\SPP_lab\\MyTestFramework\\Attributes\\ParallelAttributes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MyTestFramework\\Attributes\\ParallelAttributes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\Documents\\SPP_lab\\MyTestFramework\\Attributes\\LifecycleAttributes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MyTestFramework\\Attributes\\LifecycleAttributes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\Documents\\SPP_lab\\SampleProject\\AsyncDataService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SampleProject\\AsyncDataService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\Documents\\SPP_lab\\SampleProject\\SampleProject.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SampleProject\\SampleProject.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\Documents\\SPP_lab\\MyTestFramework\\Attributes\\TestMethodAttribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MyTestFramework\\Attributes\\TestMethodAttribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,37 +82,228 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 6,
           "Children": [
             {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "E:\\SPP_lab\\TestRunner\\Program.cs",
-              "RelativeDocumentMoniker": "TestRunner\\Program.cs",
-              "ToolTip": "E:\\SPP_lab\\TestRunner\\Program.cs",
-              "RelativeToolTip": "TestRunner\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAZAAAAAAAAAA==",
+              "DocumentIndex": 5,
+              "Title": "ReportGenerator.cs",
+              "DocumentMoniker": "Z:\\Documents\\SPP_lab\\MyTestFramework\\Runner\\ReportGenerator.cs",
+              "RelativeDocumentMoniker": "MyTestFramework\\Runner\\ReportGenerator.cs",
+              "ToolTip": "Z:\\Documents\\SPP_lab\\MyTestFramework\\Runner\\ReportGenerator.cs",
+              "RelativeToolTip": "MyTestFramework\\Runner\\ReportGenerator.cs",
+              "ViewState": "AgIAAIwAAAAAZGZmZmYUwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-08T23:09:25.664Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-13T17:04:21.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ParallelTestEngine.cs",
+              "DocumentMoniker": "Z:\\Documents\\SPP_lab\\MyTestFramework\\Runner\\ParallelTestEngine.cs",
+              "RelativeDocumentMoniker": "MyTestFramework\\Runner\\ParallelTestEngine.cs",
+              "ToolTip": "Z:\\Documents\\SPP_lab\\MyTestFramework\\Runner\\ParallelTestEngine.cs",
+              "RelativeToolTip": "MyTestFramework\\Runner\\ParallelTestEngine.cs",
+              "ViewState": "AgIAAGYBAAAAnpmZmdkkwJ0AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T14:04:34.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Calculator.cs",
+              "DocumentMoniker": "Z:\\Documents\\SPP_lab\\SampleProject\\Calculator.cs",
+              "RelativeDocumentMoniker": "SampleProject\\Calculator.cs",
+              "ToolTip": "Z:\\Documents\\SPP_lab\\SampleProject\\Calculator.cs",
+              "RelativeToolTip": "SampleProject\\Calculator.cs",
+              "ViewState": "AgIAAAgAAADAmZmZmdkhwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T13:59:12.086Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "AsyncDataService.cs",
-              "DocumentMoniker": "E:\\SPP_lab\\SampleProject\\AsyncDataService.cs",
-              "RelativeDocumentMoniker": "SampleProject\\AsyncDataService.cs",
-              "ToolTip": "E:\\SPP_lab\\SampleProject\\AsyncDataService.cs",
-              "RelativeToolTip": "SampleProject\\AsyncDataService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "TestExceptions.cs",
+              "DocumentMoniker": "Z:\\Documents\\SPP_lab\\MyTestFramework\\Exceptions\\TestExceptions.cs",
+              "RelativeDocumentMoniker": "MyTestFramework\\Exceptions\\TestExceptions.cs",
+              "ToolTip": "Z:\\Documents\\SPP_lab\\MyTestFramework\\Exceptions\\TestExceptions.cs",
+              "RelativeToolTip": "MyTestFramework\\Exceptions\\TestExceptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-08T23:08:58.06Z",
+              "WhenOpened": "2026-04-13T13:59:43.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Assert.cs",
+              "DocumentMoniker": "Z:\\Documents\\SPP_lab\\MyTestFramework\\Assertions\\Assert.cs",
+              "RelativeDocumentMoniker": "MyTestFramework\\Assertions\\Assert.cs",
+              "ToolTip": "Z:\\Documents\\SPP_lab\\MyTestFramework\\Assertions\\Assert.cs",
+              "RelativeToolTip": "MyTestFramework\\Assertions\\Assert.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAkwLcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T13:47:37.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TestRunner.csproj",
+              "DocumentMoniker": "Z:\\Documents\\SPP_lab\\TestRunner\\TestRunner.csproj",
+              "RelativeDocumentMoniker": "TestRunner\\TestRunner.csproj",
+              "ToolTip": "Z:\\Documents\\SPP_lab\\TestRunner\\TestRunner.csproj",
+              "RelativeToolTip": "TestRunner\\TestRunner.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-13T17:00:55.715Z",
               "EditorCaption": ""
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TestResult.cs",
+              "DocumentMoniker": "Z:\\Documents\\SPP_lab\\MyTestFramework\\Runner\\TestResult.cs",
+              "RelativeDocumentMoniker": "MyTestFramework\\Runner\\TestResult.cs",
+              "ToolTip": "Z:\\Documents\\SPP_lab\\MyTestFramework\\Runner\\TestResult.cs",
+              "RelativeToolTip": "MyTestFramework\\Runner\\TestResult.cs",
+              "ViewState": "AgIAACcAAABgMjMzM5MwwEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T17:15:16.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AsyncTests.cs",
+              "DocumentMoniker": "Z:\\Documents\\SPP_lab\\SampleProject.Tests\\AsyncTests.cs",
+              "RelativeDocumentMoniker": "SampleProject.Tests\\AsyncTests.cs",
+              "ToolTip": "Z:\\Documents\\SPP_lab\\SampleProject.Tests\\AsyncTests.cs",
+              "RelativeToolTip": "SampleProject.Tests\\AsyncTests.cs",
+              "ViewState": "AgIAAAsAAAAAaGZmZmYEwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T14:06:16.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ISharedContext.cs",
+              "DocumentMoniker": "Z:\\Documents\\SPP_lab\\MyTestFramework\\Runner\\ISharedContext.cs",
+              "RelativeDocumentMoniker": "MyTestFramework\\Runner\\ISharedContext.cs",
+              "ToolTip": "Z:\\Documents\\SPP_lab\\MyTestFramework\\Runner\\ISharedContext.cs",
+              "RelativeToolTip": "MyTestFramework\\Runner\\ISharedContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T14:04:30.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "Z:\\Documents\\SPP_lab\\TestRunner\\Program.cs",
+              "RelativeDocumentMoniker": "TestRunner\\Program.cs",
+              "ToolTip": "Z:\\Documents\\SPP_lab\\TestRunner\\Program.cs",
+              "RelativeToolTip": "TestRunner\\Program.cs",
+              "ViewState": "AgIAAI8AAAAAV2ZmZuYswE8AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T23:09:25.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ParameterAttributes.cs",
+              "DocumentMoniker": "Z:\\Documents\\SPP_lab\\MyTestFramework\\Attributes\\ParameterAttributes.cs",
+              "RelativeDocumentMoniker": "MyTestFramework\\Attributes\\ParameterAttributes.cs",
+              "ToolTip": "Z:\\Documents\\SPP_lab\\MyTestFramework\\Attributes\\ParameterAttributes.cs",
+              "RelativeToolTip": "MyTestFramework\\Attributes\\ParameterAttributes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T13:47:03.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ParallelAttributes.cs",
+              "DocumentMoniker": "Z:\\Documents\\SPP_lab\\MyTestFramework\\Attributes\\ParallelAttributes.cs",
+              "RelativeDocumentMoniker": "MyTestFramework\\Attributes\\ParallelAttributes.cs",
+              "ToolTip": "Z:\\Documents\\SPP_lab\\MyTestFramework\\Attributes\\ParallelAttributes.cs",
+              "RelativeToolTip": "MyTestFramework\\Attributes\\ParallelAttributes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T13:46:24.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SharedContextAttribute.cs",
+              "DocumentMoniker": "Z:\\Documents\\SPP_lab\\MyTestFramework\\Attributes\\SharedContextAttribute.cs",
+              "RelativeDocumentMoniker": "MyTestFramework\\Attributes\\SharedContextAttribute.cs",
+              "ToolTip": "Z:\\Documents\\SPP_lab\\MyTestFramework\\Attributes\\SharedContextAttribute.cs",
+              "RelativeToolTip": "MyTestFramework\\Attributes\\SharedContextAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T13:47:11.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TestClassAttribute.cs",
+              "DocumentMoniker": "Z:\\Documents\\SPP_lab\\MyTestFramework\\Attributes\\TestClassAttribute.cs",
+              "RelativeDocumentMoniker": "MyTestFramework\\Attributes\\TestClassAttribute.cs",
+              "ToolTip": "Z:\\Documents\\SPP_lab\\MyTestFramework\\Attributes\\TestClassAttribute.cs",
+              "RelativeToolTip": "MyTestFramework\\Attributes\\TestClassAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T13:46:11.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LifecycleAttributes.cs",
+              "DocumentMoniker": "Z:\\Documents\\SPP_lab\\MyTestFramework\\Attributes\\LifecycleAttributes.cs",
+              "RelativeDocumentMoniker": "MyTestFramework\\Attributes\\LifecycleAttributes.cs",
+              "ToolTip": "Z:\\Documents\\SPP_lab\\MyTestFramework\\Attributes\\LifecycleAttributes.cs",
+              "RelativeToolTip": "MyTestFramework\\Attributes\\LifecycleAttributes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T13:46:22.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AsyncDataService.cs",
+              "DocumentMoniker": "Z:\\Documents\\SPP_lab\\SampleProject\\AsyncDataService.cs",
+              "RelativeDocumentMoniker": "SampleProject\\AsyncDataService.cs",
+              "ToolTip": "Z:\\Documents\\SPP_lab\\SampleProject\\AsyncDataService.cs",
+              "RelativeToolTip": "SampleProject\\AsyncDataService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T23:08:58.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SampleProject.csproj",
+              "DocumentMoniker": "Z:\\Documents\\SPP_lab\\SampleProject\\SampleProject.csproj",
+              "RelativeDocumentMoniker": "SampleProject\\SampleProject.csproj",
+              "ToolTip": "Z:\\Documents\\SPP_lab\\SampleProject\\SampleProject.csproj",
+              "RelativeToolTip": "SampleProject\\SampleProject.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-13T13:59:09.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TestMethodAttribute.cs",
+              "DocumentMoniker": "Z:\\Documents\\SPP_lab\\MyTestFramework\\Attributes\\TestMethodAttribute.cs",
+              "RelativeDocumentMoniker": "MyTestFramework\\Attributes\\TestMethodAttribute.cs",
+              "ToolTip": "Z:\\Documents\\SPP_lab\\MyTestFramework\\Attributes\\TestMethodAttribute.cs",
+              "RelativeToolTip": "MyTestFramework\\Attributes\\TestMethodAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T13:47:23.894Z"
             }
           ]
         }

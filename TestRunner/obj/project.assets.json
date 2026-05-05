@@ -1,10 +1,23 @@
 {
   "version": 3,
   "targets": {
-    "net8.0": {
+    "net9.0": {
+      "CustomThreadPool/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "dependencies": {
+          "MyTestFramework": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/CustomThreadPool.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/CustomThreadPool.dll": {}
+        }
+      },
       "MyTestFramework/1.0.0": {
         "type": "project",
-        "framework": ".NETCoreApp,Version=v8.0",
+        "framework": ".NETCoreApp,Version=v9.0",
         "compile": {
           "bin/placeholder/MyTestFramework.dll": {}
         },
@@ -14,7 +27,7 @@
       },
       "SampleProject/1.0.0": {
         "type": "project",
-        "framework": ".NETCoreApp,Version=v8.0",
+        "framework": ".NETCoreApp,Version=v9.0",
         "compile": {
           "bin/placeholder/SampleProject.dll": {}
         },
@@ -24,7 +37,7 @@
       },
       "SampleProject.Tests/1.0.0": {
         "type": "project",
-        "framework": ".NETCoreApp,Version=v8.0",
+        "framework": ".NETCoreApp,Version=v9.0",
         "dependencies": {
           "MyTestFramework": "1.0.0",
           "SampleProject": "1.0.0"
@@ -39,6 +52,11 @@
     }
   },
   "libraries": {
+    "CustomThreadPool/1.0.0": {
+      "type": "project",
+      "path": "../CustomThreadPool/CustomThreadPool.csproj",
+      "msbuildProject": "../CustomThreadPool/CustomThreadPool.csproj"
+    },
     "MyTestFramework/1.0.0": {
       "type": "project",
       "path": "../MyTestFramework/MyTestFramework.csproj",
@@ -56,43 +74,56 @@
     }
   },
   "projectFileDependencyGroups": {
-    "net8.0": [
+    "net9.0": [
+      "CustomThreadPool >= 1.0.0",
       "MyTestFramework >= 1.0.0",
+      "SampleProject >= 1.0.0",
       "SampleProject.Tests >= 1.0.0"
     ]
   },
   "packageFolders": {
-    "C:\\Users\\User\\.nuget\\packages\\": {}
+    "C:\\Users\\fenikhey\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "E:\\SPP_lab\\TestRunner\\TestRunner.csproj",
+      "projectUniqueName": "\\\\Mac\\Home\\Documents\\SPP_lab\\TestRunner\\TestRunner.csproj",
       "projectName": "TestRunner",
-      "projectPath": "E:\\SPP_lab\\TestRunner\\TestRunner.csproj",
-      "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
-      "outputPath": "E:\\SPP_lab\\TestRunner\\obj\\",
+      "projectPath": "\\\\Mac\\Home\\Documents\\SPP_lab\\TestRunner\\TestRunner.csproj",
+      "packagesPath": "C:\\Users\\fenikhey\\.nuget\\packages\\",
+      "outputPath": "\\\\Mac\\Home\\Documents\\SPP_lab\\TestRunner\\obj\\",
       "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
       "configFilePaths": [
-        "C:\\Users\\User\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\fenikhey\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
-        "net8.0"
+        "net9.0"
       ],
       "sources": {
         "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
-        "net8.0": {
-          "targetAlias": "net8.0",
+        "net9.0": {
+          "targetAlias": "net9.0",
           "projectReferences": {
-            "E:\\SPP_lab\\MyTestFramework\\MyTestFramework.csproj": {
-              "projectPath": "E:\\SPP_lab\\MyTestFramework\\MyTestFramework.csproj"
+            "\\\\Mac\\Home\\Documents\\SPP_lab\\CustomThreadPool\\CustomThreadPool.csproj": {
+              "projectPath": "\\\\Mac\\Home\\Documents\\SPP_lab\\CustomThreadPool\\CustomThreadPool.csproj"
             },
-            "E:\\SPP_lab\\SampleProject.Tests\\SampleProject.Tests.csproj": {
-              "projectPath": "E:\\SPP_lab\\SampleProject.Tests\\SampleProject.Tests.csproj"
+            "\\\\Mac\\Home\\Documents\\SPP_lab\\MyTestFramework\\MyTestFramework.csproj": {
+              "projectPath": "\\\\Mac\\Home\\Documents\\SPP_lab\\MyTestFramework\\MyTestFramework.csproj"
+            },
+            "\\\\Mac\\Home\\Documents\\SPP_lab\\SampleProject.Tests\\SampleProject.Tests.csproj": {
+              "projectPath": "\\\\Mac\\Home\\Documents\\SPP_lab\\SampleProject.Tests\\SampleProject.Tests.csproj"
+            },
+            "\\\\Mac\\Home\\Documents\\SPP_lab\\SampleProject\\SampleProject.csproj": {
+              "projectPath": "\\\\Mac\\Home\\Documents\\SPP_lab\\SampleProject\\SampleProject.csproj"
             }
           }
         }
@@ -107,11 +138,11 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "9.0.300"
+      "SdkAnalysisLevel": "9.0.200"
     },
     "frameworks": {
-      "net8.0": {
-        "targetAlias": "net8.0",
+      "net9.0": {
+        "targetAlias": "net9.0",
         "imports": [
           "net461",
           "net462",
@@ -128,7 +159,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.203/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
